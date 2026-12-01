@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/appointments/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/Users/sanjanasingh/Downloads/clinic-website-redesign/src/app/api/appointments/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

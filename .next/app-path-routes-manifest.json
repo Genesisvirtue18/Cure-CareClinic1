@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/api/ai-agent/route": "/api/ai-agent",
+  "/api/appointments/route": "/api/appointments",
+  "/api/articles/route": "/api/articles",
+  "/api/inquiries/route": "/api/inquiries",
+  "/api/reviews/route": "/api/reviews",
+  "/api/health/route": "/api/health",
+  "/page": "/",
+  "/blog/[slug]/page": "/blog/[slug]",
+  "/blog/page": "/blog",
+  "/services/page": "/services",
+  "/services/[slug]/page": "/services/[slug]"
+}
